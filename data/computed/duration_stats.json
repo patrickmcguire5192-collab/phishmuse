@@ -1,7 +1,7 @@
 {
   "you-enjoy-myself": {
     "track_count": 601,
-    "avg_duration_min": 18.473173266777593,
+    "avg_duration_min": 18.473137992235166,
     "median_duration_min": 18.39005,
     "min_duration_min": 0.5666666666666667,
     "max_duration_min": 40.5329,
@@ -67,7 +67,7 @@
   },
   "tweezer": {
     "track_count": 470,
-    "avg_duration_min": 13.16157159574468,
+    "avg_duration_min": 13.161543510638298,
     "median_duration_min": 12.169583333333334,
     "min_duration_min": 0.5303166666666667,
     "max_duration_min": 50.276133333333334,
@@ -250,7 +250,7 @@
   },
   "david-bowie": {
     "track_count": 477,
-    "avg_duration_min": 13.028237945492663,
+    "avg_duration_min": 13.02820677847659,
     "median_duration_min": 12.613933333333334,
     "min_duration_min": 0.11658333333333333,
     "max_duration_min": 37.4617,
@@ -306,7 +306,7 @@
   },
   "harry-hood": {
     "track_count": 436,
-    "avg_duration_min": 13.38926616972477,
+    "avg_duration_min": 13.389237652905198,
     "median_duration_min": 13.266983333333334,
     "min_duration_min": 2.5425833333333334,
     "max_duration_min": 29.589033333333333,
@@ -425,7 +425,7 @@
   },
   "fluffhead": {
     "track_count": 277,
-    "avg_duration_min": 14.624952707581228,
+    "avg_duration_min": 14.624917027677498,
     "median_duration_min": 14.65525,
     "min_duration_min": 3.94145,
     "max_duration_min": 32.9769,
@@ -564,7 +564,7 @@
   },
   "bathtub-gin": {
     "track_count": 315,
-    "avg_duration_min": 12.13201470899471,
+    "avg_duration_min": 12.132007037037036,
     "median_duration_min": 11.901383333333333,
     "min_duration_min": 0.3938833333333333,
     "max_duration_min": 31.05915,
@@ -600,7 +600,7 @@
   },
   "run-like-an-antelope": {
     "track_count": 500,
-    "avg_duration_min": 11.125728066666667,
+    "avg_duration_min": 11.1257071,
     "median_duration_min": 10.958216666666667,
     "min_duration_min": 0.07358333333333333,
     "max_duration_min": 20.661916666666666,
@@ -615,7 +615,7 @@
   },
   "chalk-dust-torture": {
     "track_count": 522,
-    "avg_duration_min": 8.398705747126437,
+    "avg_duration_min": 8.398675319284802,
     "median_duration_min": 7.060033333333333,
     "min_duration_min": 0.93605,
     "max_duration_min": 28.814,
@@ -661,7 +661,7 @@
   },
   "stash": {
     "track_count": 451,
-    "avg_duration_min": 11.485811123429416,
+    "avg_duration_min": 11.485776607538803,
     "median_duration_min": 11.36065,
     "min_duration_min": 0.9164666666666667,
     "max_duration_min": 30.423666666666666,
@@ -682,7 +682,7 @@
   },
   "reba": {
     "track_count": 404,
-    "avg_duration_min": 12.931369389438943,
+    "avg_duration_min": 12.931342367986797,
     "median_duration_min": 12.642833333333334,
     "min_duration_min": 0.048766666666666666,
     "max_duration_min": 20.6855,
@@ -697,7 +697,7 @@
   },
   "slave-to-the-traffic-light": {
     "track_count": 288,
-    "avg_duration_min": 9.917061342592593,
+    "avg_duration_min": 9.91703912037037,
     "median_duration_min": 10.135516666666666,
     "min_duration_min": 2.3096666666666668,
     "max_duration_min": 16.732583333333334,
@@ -850,8 +850,8 @@
   },
   "split-open-and-melt": {
     "track_count": 348,
-    "avg_duration_min": 11.051360488505747,
-    "median_duration_min": 10.737633333333333,
+    "avg_duration_min": 11.051330699233716,
+    "median_duration_min": 10.736883333333333,
     "min_duration_min": 1.2899166666666666,
     "max_duration_min": 31.4471,
     "longest": {
@@ -876,7 +876,7 @@
   },
   "maze": {
     "track_count": 349,
-    "avg_duration_min": 10.410020200573065,
+    "avg_duration_min": 10.410002340019103,
     "median_duration_min": 10.1357,
     "min_duration_min": 0.08666666666666667,
     "max_duration_min": 17.712683333333334,
@@ -891,7 +891,7 @@
   },
   "weekapaug-groove": {
     "track_count": 510,
-    "avg_duration_min": 7.779898758169935,
+    "avg_duration_min": 7.779864411764706,
     "median_duration_min": 7.209366666666667,
     "min_duration_min": 0.9976333333333334,
     "max_duration_min": 18.2596,
@@ -921,7 +921,7 @@
   },
   "tube": {
     "track_count": 199,
-    "avg_duration_min": 6.408426046901172,
+    "avg_duration_min": 6.408410552763819,
     "median_duration_min": 5.857516666666666,
     "min_duration_min": 1.6172,
     "max_duration_min": 17.554283333333334,
@@ -967,7 +967,7 @@
   },
   "possum": {
     "track_count": 541,
-    "avg_duration_min": 9.350217406038201,
+    "avg_duration_min": 9.35016561922366,
     "median_duration_min": 9.216866666666666,
     "min_duration_min": 0.4483333333333333,
     "max_duration_min": 17.439783333333335,
@@ -1138,7 +1138,7 @@
   },
   "cities": {
     "track_count": 107,
-    "avg_duration_min": 8.014848442367601,
+    "avg_duration_min": 8.014834735202491,
     "median_duration_min": 6.858666666666666,
     "min_duration_min": 0.7111333333333333,
     "max_duration_min": 23.1505,
@@ -1204,7 +1204,7 @@
   },
   "ya-mar": {
     "track_count": 231,
-    "avg_duration_min": 8.172845887445888,
+    "avg_duration_min": 8.172802813852813,
     "median_duration_min": 7.59075,
     "min_duration_min": 3.9257666666666666,
     "max_duration_min": 18.84335,

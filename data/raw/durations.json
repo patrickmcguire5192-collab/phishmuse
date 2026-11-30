@@ -30,8 +30,8 @@
     },
     {
       "date": "1987-04-24",
-      "duration_ms": 583053,
-      "duration_min": 9.71755,
+      "duration_ms": 583000,
+      "duration_min": 9.716666666666667,
       "venue": "Billings Lounge, University of Vermont",
       "position": 5
     },
@@ -177,8 +177,8 @@
     },
     {
       "date": "1992-05-02",
-      "duration_ms": 1168588,
-      "duration_min": 19.476466666666667,
+      "duration_ms": 1168533,
+      "duration_min": 19.47555,
       "venue": "Cabaret Metro",
       "position": 19
     },
@@ -254,8 +254,8 @@
     },
     {
       "date": "1992-08-19",
-      "duration_ms": 1032411,
-      "duration_min": 17.20685,
+      "duration_ms": 1032347,
+      "duration_min": 17.205783333333333,
       "venue": "Pima County Fairgrounds",
       "position": 5
     },
@@ -289,8 +289,8 @@
     },
     {
       "date": "1992-11-25",
-      "duration_ms": 1130710,
-      "duration_min": 18.845166666666668,
+      "duration_ms": 1130667,
+      "duration_min": 18.84445,
       "venue": "Keswick Theatre",
       "position": 16
     },
@@ -989,8 +989,8 @@
     },
     {
       "date": "1993-12-28",
-      "duration_ms": 1250508,
-      "duration_min": 20.8418,
+      "duration_ms": 1250467,
+      "duration_min": 20.841116666666668,
       "venue": "Bender Arena, American University",
       "position": 12
     },
@@ -1003,8 +1003,8 @@
     },
     {
       "date": "1988-02-08",
-      "duration_ms": 910733,
-      "duration_min": 15.178883333333333,
+      "duration_ms": 910693,
+      "duration_min": 15.178216666666666,
       "venue": "Nectar's",
       "position": 7
     },
@@ -1290,8 +1290,8 @@
     },
     {
       "date": "1991-04-26",
-      "duration_ms": 1028650,
-      "duration_min": 17.144166666666667,
+      "duration_ms": 1028600,
+      "duration_min": 17.143333333333334,
       "venue": "Hartman Union Activities Center, Plymouth State University",
       "position": 9
     },
@@ -1332,8 +1332,8 @@
     },
     {
       "date": "1991-05-03",
-      "duration_ms": 1040849,
-      "duration_min": 17.347483333333333,
+      "duration_ms": 1040808,
+      "duration_min": 17.3468,
       "venue": "Somerville Theatre",
       "position": 17
     },
@@ -1437,8 +1437,8 @@
     },
     {
       "date": "1991-10-31",
-      "duration_ms": 995892,
-      "duration_min": 16.5982,
+      "duration_ms": 995832,
+      "duration_min": 16.5972,
       "venue": "Armstrong Hall, Colorado College",
       "position": 10
     },
@@ -1514,8 +1514,8 @@
     },
     {
       "date": "1989-02-18",
-      "duration_ms": 1048503,
-      "duration_min": 17.47505,
+      "duration_ms": 1048453,
+      "duration_min": 17.474216666666667,
       "venue": "Old Stone Church",
       "position": 14
     },
@@ -1570,8 +1570,8 @@
     },
     {
       "date": "1989-04-30",
-      "duration_ms": 298553,
-      "duration_min": 4.975883333333333,
+      "duration_ms": 298500,
+      "duration_min": 4.975,
       "venue": "Night Stage",
       "position": 2
     },
@@ -1598,8 +1598,8 @@
     },
     {
       "date": "1989-05-21",
-      "duration_ms": 891298,
-      "duration_min": 14.854966666666666,
+      "duration_ms": 891253,
+      "duration_min": 14.854216666666666,
       "venue": "320 Spear Street",
       "position": 10
     },
@@ -1689,8 +1689,8 @@
     },
     {
       "date": "1989-09-14",
-      "duration_ms": 952764,
-      "duration_min": 15.8794,
+      "duration_ms": 952707,
+      "duration_min": 15.87845,
       "venue": "MacPhie Pub, Tufts University",
       "position": 3
     },
@@ -2032,8 +2032,8 @@
     },
     {
       "date": "1990-02-22",
-      "duration_ms": 1030113,
-      "duration_min": 17.16855,
+      "duration_ms": 1030053,
+      "duration_min": 17.16755,
       "venue": "Mabel Brown Room, Keene State College",
       "position": 2
     },
@@ -2060,8 +2060,8 @@
     },
     {
       "date": "1990-03-03",
-      "duration_ms": 1027344,
-      "duration_min": 17.1224,
+      "duration_ms": 1027280,
+      "duration_min": 17.121333333333332,
       "venue": "The Wetlands Preserve",
       "position": 11
     },
@@ -2165,15 +2165,15 @@
     },
     {
       "date": "1990-05-31",
-      "duration_ms": 910916,
-      "duration_min": 15.181933333333333,
+      "duration_ms": 910853,
+      "duration_min": 15.180883333333334,
       "venue": "The Georgia Theatre",
       "position": 2
     },
     {
       "date": "1990-06-02",
-      "duration_ms": 1006602,
-      "duration_min": 16.7767,
+      "duration_ms": 1006554,
+      "duration_min": 16.7759,
       "venue": "Greenstreets",
       "position": 11
     },
@@ -2186,8 +2186,8 @@
     },
     {
       "date": "1990-06-07",
-      "duration_ms": 980715,
-      "duration_min": 16.34525,
+      "duration_ms": 980667,
+      "duration_min": 16.34445,
       "venue": "The Bayou",
       "position": 6
     },
@@ -2291,8 +2291,8 @@
     },
     {
       "date": "1990-11-15",
-      "duration_ms": 1058717,
-      "duration_min": 17.64528333333333,
+      "duration_ms": 1058676,
+      "duration_min": 17.6446,
       "venue": "Lengyel Gym, University of Maine",
       "position": 6
     },
@@ -3341,8 +3341,8 @@
     },
     {
       "date": "1991-08-03",
-      "duration_ms": 1028016,
-      "duration_min": 17.1336,
+      "duration_ms": 1027971,
+      "duration_min": 17.13285,
       "venue": "Larrabee Farm, a.k.a. Amy\u2019s Farm",
       "position": 22
     },
@@ -3369,15 +3369,15 @@
     },
     {
       "date": "1990-04-29",
-      "duration_ms": 998949,
-      "duration_min": 16.64915,
+      "duration_ms": 998893,
+      "duration_min": 16.648216666666666,
       "venue": "Woodbury Ski & Racquet Club",
       "position": 4
     },
     {
       "date": "1986-04-01",
-      "duration_ms": 825391,
-      "duration_min": 13.756516666666666,
+      "duration_ms": 825339,
+      "duration_min": 13.75565,
       "venue": "Hunt's",
       "position": 7
     },
@@ -3691,22 +3691,22 @@
     },
     {
       "date": "1988-07-29",
-      "duration_ms": 746501,
-      "duration_min": 12.441683333333334,
+      "duration_ms": 746460,
+      "duration_min": 12.441,
       "venue": "The Roma",
       "position": 1
     },
     {
       "date": "1988-08-05",
-      "duration_ms": 1056026,
-      "duration_min": 17.600433333333335,
+      "duration_ms": 1055995,
+      "duration_min": 17.599916666666665,
       "venue": "The Roma",
       "position": 2
     },
     {
       "date": "1990-04-08",
-      "duration_ms": 967784,
-      "duration_min": 16.129733333333334,
+      "duration_ms": 967756,
+      "duration_min": 16.129266666666666,
       "venue": "Fly Me to the Moon Saloon",
       "position": 3
     },
@@ -4076,8 +4076,8 @@
     },
     {
       "date": "1990-11-09",
-      "duration_ms": 983136,
-      "duration_min": 16.3856,
+      "duration_ms": 983093,
+      "duration_min": 16.384883333333335,
       "venue": "Lounge Ax",
       "position": 3
     },
@@ -4960,8 +4960,8 @@
     },
     {
       "date": "1991-03-29",
-      "duration_ms": 628376,
-      "duration_min": 10.472933333333334,
+      "duration_ms": 628320,
+      "duration_min": 10.472,
       "venue": "DNA Lounge",
       "position": 16
     },
@@ -5030,8 +5030,8 @@
     },
     {
       "date": "1991-05-03",
-      "duration_ms": 602096,
-      "duration_min": 10.034933333333333,
+      "duration_ms": 602045,
+      "duration_min": 10.034083333333333,
       "venue": "Somerville Theatre",
       "position": 8
     },
@@ -5072,15 +5072,15 @@
     },
     {
       "date": "1991-09-30",
-      "duration_ms": 703817,
-      "duration_min": 11.730283333333333,
+      "duration_ms": 703773,
+      "duration_min": 11.72955,
       "venue": "The Dugout Lounge, Ohio University",
       "position": 14
     },
     {
       "date": "1991-10-12",
-      "duration_ms": 545280,
-      "duration_min": 9.088,
+      "duration_ms": 545240,
+      "duration_min": 9.087333333333333,
       "venue": "Roseland Theater",
       "position": 10
     },
@@ -5142,8 +5142,8 @@
     },
     {
       "date": "1991-12-31",
-      "duration_ms": 792947,
-      "duration_min": 13.215783333333333,
+      "duration_ms": 792920,
+      "duration_min": 13.215333333333334,
       "venue": "Worcester Memorial Auditorium",
       "position": 23
     },
@@ -5324,15 +5324,15 @@
     },
     {
       "date": "1990-05-11",
-      "duration_ms": 687909,
-      "duration_min": 11.46515,
+      "duration_ms": 687853,
+      "duration_min": 11.464216666666667,
       "venue": "The Living Room",
       "position": 13
     },
     {
       "date": "1990-05-13",
-      "duration_ms": 741904,
-      "duration_min": 12.365066666666667,
+      "duration_ms": 741853,
+      "duration_min": 12.364216666666668,
       "venue": "The Front",
       "position": 16
     },
@@ -5359,22 +5359,22 @@
     },
     {
       "date": "1990-05-31",
-      "duration_ms": 692532,
-      "duration_min": 11.5422,
+      "duration_ms": 692480,
+      "duration_min": 11.541333333333334,
       "venue": "The Georgia Theatre",
       "position": 7
     },
     {
       "date": "1990-06-02",
-      "duration_ms": 689554,
-      "duration_min": 11.492566666666667,
+      "duration_ms": 689494,
+      "duration_min": 11.491566666666667,
       "venue": "Greenstreets",
       "position": 8
     },
     {
       "date": "1990-06-07",
-      "duration_ms": 763873,
-      "duration_min": 12.731216666666667,
+      "duration_ms": 763813,
+      "duration_min": 12.730216666666667,
       "venue": "The Bayou",
       "position": 12
     },
@@ -5422,29 +5422,29 @@
     },
     {
       "date": "1990-09-20",
-      "duration_ms": 588696,
-      "duration_min": 9.8116,
+      "duration_ms": 588640,
+      "duration_min": 9.810666666666666,
       "venue": "Somerville Theatre",
       "position": 17
     },
     {
       "date": "1990-09-20",
-      "duration_ms": 156604,
-      "duration_min": 2.6100666666666665,
+      "duration_ms": 156560,
+      "duration_min": 2.6093333333333333,
       "venue": "Somerville Theatre",
       "position": 19
     },
     {
       "date": "1990-09-22",
-      "duration_ms": 671791,
-      "duration_min": 11.196516666666666,
+      "duration_ms": 671747,
+      "duration_min": 11.195783333333333,
       "venue": "Student Union Ballroom, University of Massachusetts",
       "position": 15
     },
     {
       "date": "1990-09-29",
-      "duration_ms": 701518,
-      "duration_min": 11.691966666666668,
+      "duration_ms": 701453,
+      "duration_min": 11.690883333333334,
       "venue": "23 East Cabaret",
       "position": 13
     },
@@ -6339,8 +6339,8 @@
     },
     {
       "date": "1991-08-03",
-      "duration_ms": 582672,
-      "duration_min": 9.7112,
+      "duration_ms": 582647,
+      "duration_min": 9.710783333333334,
       "venue": "Larrabee Farm, a.k.a. Amy\u2019s Farm",
       "position": 18
     },
@@ -6605,8 +6605,8 @@
     },
     {
       "date": "1991-04-03",
-      "duration_ms": 670563,
-      "duration_min": 11.17605,
+      "duration_ms": 670533,
+      "duration_min": 11.17555,
       "venue": "Britt Ballroom, Southern Oregon State College",
       "position": 7
     },
@@ -6899,8 +6899,8 @@
     },
     {
       "date": "1990-04-09",
-      "duration_ms": 765179,
-      "duration_min": 12.752983333333333,
+      "duration_ms": 765148,
+      "duration_min": 12.752466666666667,
       "venue": "Fly Me to the Moon Saloon",
       "position": 24
     },
@@ -11553,8 +11553,8 @@
   "david-bowie": [
     {
       "date": "1986-10-31",
-      "duration_ms": 619807,
-      "duration_min": 10.330116666666667,
+      "duration_ms": 619760,
+      "duration_min": 10.329333333333333,
       "venue": "Sculpture Room, Goddard College",
       "position": 15
     },
@@ -11714,8 +11714,8 @@
     },
     {
       "date": "1992-05-02",
-      "duration_ms": 272144,
-      "duration_min": 4.535733333333333,
+      "duration_ms": 272080,
+      "duration_min": 4.534666666666666,
       "venue": "Cabaret Metro",
       "position": 16
     },
@@ -12575,8 +12575,8 @@
     },
     {
       "date": "1991-10-24",
-      "duration_ms": 764630,
-      "duration_min": 12.743833333333333,
+      "duration_ms": 764577,
+      "duration_min": 12.74295,
       "venue": "Crystal Ballroom, Hotel St. Michael",
       "position": 12
     },
@@ -12589,8 +12589,8 @@
     },
     {
       "date": "1991-10-31",
-      "duration_ms": 835814,
-      "duration_min": 13.930233333333334,
+      "duration_ms": 835764,
+      "duration_min": 13.9294,
       "venue": "Armstrong Hall, Colorado College",
       "position": 20
     },
@@ -12631,8 +12631,8 @@
     },
     {
       "date": "1991-12-04",
-      "duration_ms": 891220,
-      "duration_min": 14.853666666666667,
+      "duration_ms": 891160,
+      "duration_min": 14.852666666666666,
       "venue": "E. Glenn Giltz Auditorium, SUNY-Plattsburgh",
       "position": 11
     },
@@ -12645,8 +12645,8 @@
     },
     {
       "date": "1989-02-18",
-      "duration_ms": 690756,
-      "duration_min": 11.5126,
+      "duration_ms": 690702,
+      "duration_min": 11.5117,
       "venue": "Old Stone Church",
       "position": 18
     },
@@ -12673,15 +12673,15 @@
     },
     {
       "date": "1989-04-27",
-      "duration_ms": 749714,
-      "duration_min": 12.495233333333333,
+      "duration_ms": 749653,
+      "duration_min": 12.494216666666667,
       "venue": "Strafford Room, Memorial Union Building, University of New Hampshire",
       "position": 11
     },
     {
       "date": "1989-05-13",
-      "duration_ms": 416340,
-      "duration_min": 6.939,
+      "duration_ms": 416293,
+      "duration_min": 6.9382166666666665,
       "venue": "The Orange Grove",
       "position": 12
     },
@@ -12708,8 +12708,8 @@
     },
     {
       "date": "1989-08-26",
-      "duration_ms": 888947,
-      "duration_min": 14.815783333333334,
+      "duration_ms": 888903,
+      "duration_min": 14.81505,
       "venue": "Townshend Family Park",
       "position": 17
     },
@@ -12722,8 +12722,8 @@
     },
     {
       "date": "1989-09-14",
-      "duration_ms": 836258,
-      "duration_min": 13.937633333333334,
+      "duration_ms": 836213,
+      "duration_min": 13.936883333333334,
       "venue": "MacPhie Pub, Tufts University",
       "position": 9
     },
@@ -12981,8 +12981,8 @@
     },
     {
       "date": "1990-02-22",
-      "duration_ms": 743184,
-      "duration_min": 12.3864,
+      "duration_ms": 743120,
+      "duration_min": 12.385333333333334,
       "venue": "Mabel Brown Room, Keene State College",
       "position": 9
     },
@@ -13044,8 +13044,8 @@
     },
     {
       "date": "1990-09-15",
-      "duration_ms": 931213,
-      "duration_min": 15.520216666666666,
+      "duration_ms": 931173,
+      "duration_min": 15.51955,
       "venue": "The Colonial Theatre",
       "position": 10
     },
@@ -13107,8 +13107,8 @@
     },
     {
       "date": "1990-11-17",
-      "duration_ms": 820637,
-      "duration_min": 13.677283333333333,
+      "duration_ms": 820587,
+      "duration_min": 13.67645,
       "venue": "Somerville Theatre",
       "position": 11
     },
@@ -14199,8 +14199,8 @@
     },
     {
       "date": "1994-04-24",
-      "duration_ms": 1290449,
-      "duration_min": 21.507483333333333,
+      "duration_ms": 1290400,
+      "duration_min": 21.506666666666668,
       "venue": "Grady Cole Center",
       "position": 13
     },
@@ -14304,8 +14304,8 @@
     },
     {
       "date": "1991-04-03",
-      "duration_ms": 668473,
-      "duration_min": 11.141216666666667,
+      "duration_ms": 668440,
+      "duration_min": 11.140666666666666,
       "venue": "Britt Ballroom, Southern Oregon State College",
       "position": 21
     },
@@ -14395,8 +14395,8 @@
     },
     {
       "date": "1988-08-04",
-      "duration_ms": 799739,
-      "duration_min": 13.328983333333333,
+      "duration_ms": 799694,
+      "duration_min": 13.328233333333333,
       "venue": "The Roma",
       "position": 10
     },
@@ -14493,8 +14493,8 @@
     },
     {
       "date": "1989-08-23",
-      "duration_ms": 735634,
-      "duration_min": 12.260566666666668,
+      "duration_ms": 735600,
+      "duration_min": 12.26,
       "venue": "The Living Room",
       "position": 2
     },
@@ -14507,8 +14507,8 @@
     },
     {
       "date": "1990-04-09",
-      "duration_ms": 718707,
-      "duration_min": 11.97845,
+      "duration_ms": 718655,
+      "duration_min": 11.977583333333333,
       "venue": "Fly Me to the Moon Saloon",
       "position": 14
     },
@@ -14894,8 +14894,8 @@
   "harry-hood": [
     {
       "date": "1985-10-30",
-      "duration_ms": 678113,
-      "duration_min": 11.301883333333333,
+      "duration_ms": 678060,
+      "duration_min": 11.301,
       "venue": "Hunt's",
       "position": 1
     },
@@ -14908,8 +14908,8 @@
     },
     {
       "date": "1986-10-31",
-      "duration_ms": 550478,
-      "duration_min": 9.174633333333333,
+      "duration_ms": 550413,
+      "duration_min": 9.17355,
       "venue": "Sculpture Room, Goddard College",
       "position": 17
     },
@@ -14964,8 +14964,8 @@
     },
     {
       "date": "1992-03-14",
-      "duration_ms": 802978,
-      "duration_min": 13.382966666666666,
+      "duration_ms": 802920,
+      "duration_min": 13.382,
       "venue": "Roseland Ballroom",
       "position": 21
     },
@@ -15384,8 +15384,8 @@
     },
     {
       "date": "1988-02-08",
-      "duration_ms": 850103,
-      "duration_min": 14.168383333333333,
+      "duration_ms": 850053,
+      "duration_min": 14.16755,
       "venue": "Nectar's",
       "position": 18
     },
@@ -15461,8 +15461,8 @@
     },
     {
       "date": "1991-04-19",
-      "duration_ms": 697260,
-      "duration_min": 11.621,
+      "duration_ms": 697213,
+      "duration_min": 11.620216666666666,
       "venue": "Nietzsche\u2019s",
       "position": 14
     },
@@ -15475,8 +15475,8 @@
     },
     {
       "date": "1991-04-26",
-      "duration_ms": 697391,
-      "duration_min": 11.623183333333333,
+      "duration_ms": 697347,
+      "duration_min": 11.62245,
       "venue": "Hartman Union Activities Center, Plymouth State University",
       "position": 18
     },
@@ -15496,8 +15496,8 @@
     },
     {
       "date": "1991-05-17",
-      "duration_ms": 657215,
-      "duration_min": 10.953583333333333,
+      "duration_ms": 657173,
+      "duration_min": 10.952883333333334,
       "venue": "Campus Club",
       "position": 26
     },
@@ -15510,8 +15510,8 @@
     },
     {
       "date": "1991-05-04",
-      "duration_ms": 654472,
-      "duration_min": 10.907866666666667,
+      "duration_ms": 654413,
+      "duration_min": 10.906883333333333,
       "venue": "Somerville Theatre",
       "position": 17
     },
@@ -15545,15 +15545,15 @@
     },
     {
       "date": "1991-10-27",
-      "duration_ms": 662570,
-      "duration_min": 11.042833333333334,
+      "duration_ms": 662520,
+      "duration_min": 11.042,
       "venue": "Elk Ballroom",
       "position": 10
     },
     {
       "date": "1991-10-31",
-      "duration_ms": 739579,
-      "duration_min": 12.326316666666667,
+      "duration_ms": 739531,
+      "duration_min": 12.325516666666667,
       "venue": "Armstrong Hall, Colorado College",
       "position": 25
     },
@@ -15601,15 +15601,15 @@
     },
     {
       "date": "1989-05-13",
-      "duration_ms": 748278,
-      "duration_min": 12.4713,
+      "duration_ms": 748213,
+      "duration_min": 12.470216666666667,
       "venue": "The Orange Grove",
       "position": 16
     },
     {
       "date": "1989-05-21",
-      "duration_ms": 592718,
-      "duration_min": 9.878633333333333,
+      "duration_ms": 592667,
+      "duration_min": 9.877783333333333,
       "venue": "320 Spear Street",
       "position": 1
     },
@@ -15874,8 +15874,8 @@
     },
     {
       "date": "1990-06-17",
-      "duration_ms": 679758,
-      "duration_min": 11.3293,
+      "duration_ms": 679693,
+      "duration_min": 11.328216666666666,
       "venue": "Wendell Studios",
       "position": 16
     },
@@ -17540,8 +17540,8 @@
     },
     {
       "date": "1990-04-09",
-      "duration_ms": 610011,
-      "duration_min": 10.16685,
+      "duration_ms": 609962,
+      "duration_min": 10.166033333333333,
       "venue": "Fly Me to the Moon Saloon",
       "position": 20
     },
@@ -18850,8 +18850,8 @@
     },
     {
       "date": "1987-04-24",
-      "duration_ms": 577045,
-      "duration_min": 9.617416666666667,
+      "duration_ms": 577000,
+      "duration_min": 9.616666666666667,
       "venue": "Billings Lounge, University of Vermont",
       "position": 4
     },
@@ -18962,8 +18962,8 @@
     },
     {
       "date": "1992-07-12",
-      "duration_ms": 879151,
-      "duration_min": 14.652516666666667,
+      "duration_ms": 879107,
+      "duration_min": 14.651783333333332,
       "venue": "Jones Beach Amphitheater",
       "position": 5
     },
@@ -18997,8 +18997,8 @@
     },
     {
       "date": "1992-12-13",
-      "duration_ms": 826436,
-      "duration_min": 13.773933333333334,
+      "duration_ms": 826373,
+      "duration_min": 13.772883333333333,
       "venue": "Le Spectrum",
       "position": 18
     },
@@ -19298,8 +19298,8 @@
     },
     {
       "date": "1988-02-08",
-      "duration_ms": 944614,
-      "duration_min": 15.743566666666666,
+      "duration_ms": 944573,
+      "duration_min": 15.742883333333333,
       "venue": "Nectar's",
       "position": 8
     },
@@ -19452,8 +19452,8 @@
     },
     {
       "date": "1991-03-29",
-      "duration_ms": 851749,
-      "duration_min": 14.195816666666667,
+      "duration_ms": 851707,
+      "duration_min": 14.195116666666667,
       "venue": "DNA Lounge",
       "position": 15
     },
@@ -19515,8 +19515,8 @@
     },
     {
       "date": "1991-05-04",
-      "duration_ms": 816483,
-      "duration_min": 13.60805,
+      "duration_ms": 816440,
+      "duration_min": 13.607333333333333,
       "venue": "Somerville Theatre",
       "position": 8
     },
@@ -19529,8 +19529,8 @@
     },
     {
       "date": "1991-10-12",
-      "duration_ms": 849711,
-      "duration_min": 14.16185,
+      "duration_ms": 849653,
+      "duration_min": 14.160883333333333,
       "venue": "Roseland Theater",
       "position": 12
     },
@@ -19571,8 +19571,8 @@
     },
     {
       "date": "1991-11-24",
-      "duration_ms": 860395,
-      "duration_min": 14.339916666666667,
+      "duration_ms": 860347,
+      "duration_min": 14.339116666666667,
       "venue": "Webster Hall, Dartmouth College",
       "position": 6
     },
@@ -19774,8 +19774,8 @@
     },
     {
       "date": "1990-11-17",
-      "duration_ms": 897437,
-      "duration_min": 14.957283333333333,
+      "duration_ms": 897373,
+      "duration_min": 14.956216666666666,
       "venue": "Somerville Theatre",
       "position": 13
     },
@@ -20208,15 +20208,15 @@
     },
     {
       "date": "1991-08-03",
-      "duration_ms": 864552,
-      "duration_min": 14.4092,
+      "duration_ms": 864513,
+      "duration_min": 14.40855,
       "venue": "Larrabee Farm, a.k.a. Amy\u2019s Farm",
       "position": 27
     },
     {
       "date": "1990-04-29",
-      "duration_ms": 870348,
-      "duration_min": 14.5058,
+      "duration_ms": 870293,
+      "duration_min": 14.504883333333334,
       "venue": "Woodbury Ski & Racquet Club",
       "position": 9
     },
@@ -20397,8 +20397,8 @@
     },
     {
       "date": "1988-07-30",
-      "duration_ms": 881424,
-      "duration_min": 14.6904,
+      "duration_ms": 881373,
+      "duration_min": 14.68955,
       "venue": "The Roma",
       "position": 17
     },
@@ -24381,8 +24381,8 @@
     },
     {
       "date": "1991-10-31",
-      "duration_ms": 429714,
-      "duration_min": 7.1619,
+      "duration_ms": 429670,
+      "duration_min": 7.1611666666666665,
       "venue": "Armstrong Hall, Colorado College",
       "position": 8
     },
@@ -24759,8 +24759,8 @@
     },
     {
       "date": "1990-05-13",
-      "duration_ms": 410619,
-      "duration_min": 6.84365,
+      "duration_ms": 410560,
+      "duration_min": 6.842666666666666,
       "venue": "The Front",
       "position": 1
     },
@@ -24780,8 +24780,8 @@
     },
     {
       "date": "1990-09-15",
-      "duration_ms": 476735,
-      "duration_min": 7.945583333333333,
+      "duration_ms": 476693,
+      "duration_min": 7.944883333333333,
       "venue": "The Colonial Theatre",
       "position": 18
     },
@@ -27078,8 +27078,8 @@
     },
     {
       "date": "1988-02-08",
-      "duration_ms": 667141,
-      "duration_min": 11.119016666666667,
+      "duration_ms": 667107,
+      "duration_min": 11.11845,
       "venue": "Nectar's",
       "position": 13
     },
@@ -27211,8 +27211,8 @@
     },
     {
       "date": "1991-04-19",
-      "duration_ms": 597159,
-      "duration_min": 9.95265,
+      "duration_ms": 597120,
+      "duration_min": 9.952,
       "venue": "Nietzsche\u2019s",
       "position": 23
     },
@@ -27267,15 +27267,15 @@
     },
     {
       "date": "1991-10-18",
-      "duration_ms": 611840,
-      "duration_min": 10.197333333333333,
+      "duration_ms": 611787,
+      "duration_min": 10.19645,
       "venue": "Great American Music Hall",
       "position": 9
     },
     {
       "date": "1991-10-27",
-      "duration_ms": 633417,
-      "duration_min": 10.55695,
+      "duration_ms": 633373,
+      "duration_min": 10.556216666666666,
       "venue": "Elk Ballroom",
       "position": 24
     },
@@ -27316,15 +27316,15 @@
     },
     {
       "date": "1991-12-31",
-      "duration_ms": 634880,
-      "duration_min": 10.581333333333333,
+      "duration_ms": 634853,
+      "duration_min": 10.580883333333333,
       "venue": "Worcester Memorial Auditorium",
       "position": 20
     },
     {
       "date": "1989-02-24",
-      "duration_ms": 508682,
-      "duration_min": 8.478033333333334,
+      "duration_ms": 508627,
+      "duration_min": 8.477116666666667,
       "venue": "The Front",
       "position": 6
     },
@@ -27414,8 +27414,8 @@
     },
     {
       "date": "1989-08-12",
-      "duration_ms": 556957,
-      "duration_min": 9.282616666666666,
+      "duration_ms": 556907,
+      "duration_min": 9.281783333333333,
       "venue": "Burlington Boathouse",
       "position": 22
     },
@@ -27428,8 +27428,8 @@
     },
     {
       "date": "1989-08-26",
-      "duration_ms": 823144,
-      "duration_min": 13.719066666666667,
+      "duration_ms": 823117,
+      "duration_min": 13.718616666666666,
       "venue": "Townshend Family Park",
       "position": 22
     },
@@ -27673,8 +27673,8 @@
     },
     {
       "date": "1990-01-26",
-      "duration_ms": 354769,
-      "duration_min": 5.912816666666667,
+      "duration_ms": 354720,
+      "duration_min": 5.912,
       "venue": "Tree Cafe",
       "position": 1
     },
@@ -27813,8 +27813,8 @@
     },
     {
       "date": "1990-09-20",
-      "duration_ms": 775784,
-      "duration_min": 12.929733333333333,
+      "duration_ms": 775733,
+      "duration_min": 12.928883333333333,
       "venue": "Somerville Theatre",
       "position": 22
     },
@@ -27862,8 +27862,8 @@
     },
     {
       "date": "1990-11-30",
-      "duration_ms": 647079,
-      "duration_min": 10.78465,
+      "duration_ms": 647027,
+      "duration_min": 10.783783333333334,
       "venue": "The Colonial Theatre",
       "position": 21
     },
@@ -29115,8 +29115,8 @@
     },
     {
       "date": "1993-08-07",
-      "duration_ms": 632085,
-      "duration_min": 10.53475,
+      "duration_ms": 632040,
+      "duration_min": 10.534,
       "venue": "Darien Lake Performing Arts Center",
       "position": 23
     },
@@ -29311,8 +29311,8 @@
     },
     {
       "date": "1988-07-30",
-      "duration_ms": 401267,
-      "duration_min": 6.687783333333333,
+      "duration_ms": 401231,
+      "duration_min": 6.6871833333333335,
       "venue": "The Roma",
       "position": 21
     },
@@ -29395,8 +29395,8 @@
     },
     {
       "date": "1988-08-04",
-      "duration_ms": 730070,
-      "duration_min": 12.167833333333334,
+      "duration_ms": 730032,
+      "duration_min": 12.1672,
       "venue": "The Roma",
       "position": 24
     },
@@ -29682,8 +29682,8 @@
     },
     {
       "date": "1992-05-05",
-      "duration_ms": 665256,
-      "duration_min": 11.0876,
+      "duration_ms": 665227,
+      "duration_min": 11.087116666666667,
       "venue": "Bogart's",
       "position": 11
     },
@@ -29810,8 +29810,8 @@
     },
     {
       "date": "1992-03-14",
-      "duration_ms": 343928,
-      "duration_min": 5.7321333333333335,
+      "duration_ms": 343867,
+      "duration_min": 5.731116666666667,
       "venue": "Roseland Ballroom",
       "position": 9
     },
@@ -29894,15 +29894,15 @@
     },
     {
       "date": "1992-05-02",
-      "duration_ms": 374700,
-      "duration_min": 6.245,
+      "duration_ms": 374640,
+      "duration_min": 6.244,
       "venue": "Cabaret Metro",
       "position": 20
     },
     {
       "date": "1992-05-05",
-      "duration_ms": 276297,
-      "duration_min": 4.60495,
+      "duration_ms": 276253,
+      "duration_min": 4.604216666666667,
       "venue": "Bogart's",
       "position": 12
     },
@@ -29950,8 +29950,8 @@
     },
     {
       "date": "1992-07-12",
-      "duration_ms": 349962,
-      "duration_min": 5.8327,
+      "duration_ms": 349907,
+      "duration_min": 5.831783333333333,
       "venue": "Jones Beach Amphitheater",
       "position": 2
     },
@@ -29978,8 +29978,8 @@
     },
     {
       "date": "1992-08-19",
-      "duration_ms": 391941,
-      "duration_min": 6.53235,
+      "duration_ms": 391880,
+      "duration_min": 6.531333333333333,
       "venue": "Pima County Fairgrounds",
       "position": 1
     },
@@ -30041,8 +30041,8 @@
     },
     {
       "date": "1992-12-13",
-      "duration_ms": 474096,
-      "duration_min": 7.9016,
+      "duration_ms": 474040,
+      "duration_min": 7.900666666666667,
       "venue": "Le Spectrum",
       "position": 19
     },
@@ -30748,8 +30748,8 @@
     },
     {
       "date": "1991-04-18",
-      "duration_ms": 370077,
-      "duration_min": 6.16795,
+      "duration_ms": 370013,
+      "duration_min": 6.166883333333334,
       "venue": "Dionysus Club, The 'Sco, Oberlin College",
       "position": 5
     },
@@ -30839,8 +30839,8 @@
     },
     {
       "date": "1991-05-03",
-      "duration_ms": 429610,
-      "duration_min": 7.160166666666667,
+      "duration_ms": 429553,
+      "duration_min": 7.159216666666667,
       "venue": "Somerville Theatre",
       "position": 3
     },
@@ -30916,8 +30916,8 @@
     },
     {
       "date": "1991-09-30",
-      "duration_ms": 334184,
-      "duration_min": 5.569733333333334,
+      "duration_ms": 334120,
+      "duration_min": 5.568666666666667,
       "venue": "The Dugout Lounge, Ohio University",
       "position": 1
     },
@@ -30937,8 +30937,8 @@
     },
     {
       "date": "1991-10-12",
-      "duration_ms": 359784,
-      "duration_min": 5.9964,
+      "duration_ms": 359720,
+      "duration_min": 5.995333333333333,
       "venue": "Roseland Theater",
       "position": 13
     },
@@ -30972,15 +30972,15 @@
     },
     {
       "date": "1991-10-27",
-      "duration_ms": 334864,
-      "duration_min": 5.581066666666667,
+      "duration_ms": 334813,
+      "duration_min": 5.580216666666667,
       "venue": "Elk Ballroom",
       "position": 3
     },
     {
       "date": "1991-10-31",
-      "duration_ms": 365322,
-      "duration_min": 6.0887,
+      "duration_ms": 365267,
+      "duration_min": 6.087783333333333,
       "venue": "Armstrong Hall, Colorado College",
       "position": 5
     },
@@ -31070,15 +31070,15 @@
     },
     {
       "date": "1991-11-24",
-      "duration_ms": 395703,
-      "duration_min": 6.59505,
+      "duration_ms": 395653,
+      "duration_min": 6.594216666666667,
       "venue": "Webster Hall, Dartmouth College",
       "position": 15
     },
     {
       "date": "1991-12-04",
-      "duration_ms": 315664,
-      "duration_min": 5.261066666666666,
+      "duration_ms": 315600,
+      "duration_min": 5.26,
       "venue": "E. Glenn Giltz Auditorium, SUNY-Plattsburgh",
       "position": 20
     },
@@ -32414,8 +32414,8 @@
     },
     {
       "date": "1991-08-03",
-      "duration_ms": 354360,
-      "duration_min": 5.906,
+      "duration_ms": 354313,
+      "duration_min": 5.905216666666667,
       "venue": "Larrabee Farm, a.k.a. Amy\u2019s Farm",
       "position": 16
     },
@@ -32568,8 +32568,8 @@
     },
     {
       "date": "1994-04-24",
-      "duration_ms": 432666,
-      "duration_min": 7.2111,
+      "duration_ms": 432613,
+      "duration_min": 7.210216666666667,
       "venue": "Grady Cole Center",
       "position": 19
     },
@@ -32729,8 +32729,8 @@
     },
     {
       "date": "1991-04-03",
-      "duration_ms": 375980,
-      "duration_min": 6.266333333333334,
+      "duration_ms": 375933,
+      "duration_min": 6.26555,
       "venue": "Britt Ballroom, Southern Oregon State College",
       "position": 13
     },
@@ -33473,8 +33473,8 @@
     },
     {
       "date": "1992-03-14",
-      "duration_ms": 511033,
-      "duration_min": 8.517216666666666,
+      "duration_ms": 510973,
+      "duration_min": 8.516216666666667,
       "venue": "Roseland Ballroom",
       "position": 7
     },
@@ -33571,8 +33571,8 @@
     },
     {
       "date": "1992-05-02",
-      "duration_ms": 594390,
-      "duration_min": 9.9065,
+      "duration_ms": 594344,
+      "duration_min": 9.905733333333334,
       "venue": "Cabaret Metro",
       "position": 10
     },
@@ -33739,8 +33739,8 @@
     },
     {
       "date": "1992-12-13",
-      "duration_ms": 576131,
-      "duration_min": 9.602183333333333,
+      "duration_ms": 576067,
+      "duration_min": 9.601116666666666,
       "venue": "Le Spectrum",
       "position": 9
     },
@@ -33816,8 +33816,8 @@
     },
     {
       "date": "1992-07-11",
-      "duration_ms": 489900,
-      "duration_min": 8.165,
+      "duration_ms": 489853,
+      "duration_min": 8.164216666666666,
       "venue": "Garden State Arts Center",
       "position": 5
     },
@@ -34460,8 +34460,8 @@
     },
     {
       "date": "1991-04-19",
-      "duration_ms": 499148,
-      "duration_min": 8.319133333333333,
+      "duration_ms": 499107,
+      "duration_min": 8.31845,
       "venue": "Nietzsche\u2019s",
       "position": 7
     },
@@ -34586,15 +34586,15 @@
     },
     {
       "date": "1991-09-30",
-      "duration_ms": 512392,
-      "duration_min": 8.539866666666667,
+      "duration_ms": 512333,
+      "duration_min": 8.538883333333333,
       "venue": "The Dugout Lounge, Ohio University",
       "position": 5
     },
     {
       "date": "1991-10-12",
-      "duration_ms": 514429,
-      "duration_min": 8.573816666666668,
+      "duration_ms": 514373,
+      "duration_min": 8.572883333333333,
       "venue": "Roseland Theater",
       "position": 5
     },
@@ -34621,8 +34621,8 @@
     },
     {
       "date": "1991-10-24",
-      "duration_ms": 481541,
-      "duration_min": 8.025683333333333,
+      "duration_ms": 481480,
+      "duration_min": 8.024666666666667,
       "venue": "Crystal Ballroom, Hotel St. Michael",
       "position": 6
     },
@@ -34691,8 +34691,8 @@
     },
     {
       "date": "1991-11-24",
-      "duration_ms": 516702,
-      "duration_min": 8.6117,
+      "duration_ms": 516640,
+      "duration_min": 8.610666666666667,
       "venue": "Webster Hall, Dartmouth College",
       "position": 3
     },
@@ -34712,8 +34712,8 @@
     },
     {
       "date": "1991-12-31",
-      "duration_ms": 540003,
-      "duration_min": 9.00005,
+      "duration_ms": 539973,
+      "duration_min": 8.99955,
       "venue": "Worcester Memorial Auditorium",
       "position": 4
     },
@@ -34936,8 +34936,8 @@
     },
     {
       "date": "1990-09-22",
-      "duration_ms": 536424,
-      "duration_min": 8.9404,
+      "duration_ms": 536373,
+      "duration_min": 8.93955,
       "venue": "Student Union Ballroom, University of Massachusetts",
       "position": 20
     },
@@ -35006,8 +35006,8 @@
     },
     {
       "date": "1990-11-30",
-      "duration_ms": 498364,
-      "duration_min": 8.306066666666666,
+      "duration_ms": 498307,
+      "duration_min": 8.305116666666667,
       "venue": "The Colonial Theatre",
       "position": 15
     },
@@ -35846,8 +35846,8 @@
     },
     {
       "date": "1991-08-03",
-      "duration_ms": 511368,
-      "duration_min": 8.5228,
+      "duration_ms": 511331,
+      "duration_min": 8.522183333333333,
       "venue": "Larrabee Farm, a.k.a. Amy\u2019s Farm",
       "position": 25
     },
@@ -36049,8 +36049,8 @@
     },
     {
       "date": "1993-08-07",
-      "duration_ms": 744020,
-      "duration_min": 12.400333333333334,
+      "duration_ms": 743960,
+      "duration_min": 12.399333333333333,
       "venue": "Darien Lake Performing Arts Center",
       "position": 4
     },
@@ -36084,8 +36084,8 @@
     },
     {
       "date": "1991-04-03",
-      "duration_ms": 532846,
-      "duration_min": 8.880766666666666,
+      "duration_ms": 532800,
+      "duration_min": 8.88,
       "venue": "Britt Ballroom, Southern Oregon State College",
       "position": 16
     },
@@ -36217,8 +36217,8 @@
     },
     {
       "date": "1992-04-08",
-      "duration_ms": 525427,
-      "duration_min": 8.757116666666667,
+      "duration_ms": 525375,
+      "duration_min": 8.75625,
       "venue": "El Rey Theater",
       "position": 9
     },
@@ -36287,8 +36287,8 @@
     },
     {
       "date": "1990-12-02",
-      "duration_ms": 474216,
-      "duration_min": 7.9036,
+      "duration_ms": 474175,
+      "duration_min": 7.902916666666667,
       "venue": "The Front",
       "position": 16
     },
@@ -36448,8 +36448,8 @@
     },
     {
       "date": "1991-02-26",
-      "duration_ms": 549408,
-      "duration_min": 9.1568,
+      "duration_ms": 549384,
+      "duration_min": 9.1564,
       "venue": "The Barrel House",
       "position": 15
     },
@@ -36532,8 +36532,8 @@
     },
     {
       "date": "1992-05-05",
-      "duration_ms": 522360,
-      "duration_min": 8.706,
+      "duration_ms": 522320,
+      "duration_min": 8.705333333333334,
       "venue": "Bogart's",
       "position": 4
     },
@@ -36639,8 +36639,8 @@
     },
     {
       "date": "1992-03-14",
-      "duration_ms": 686811,
-      "duration_min": 11.44685,
+      "duration_ms": 686760,
+      "duration_min": 11.446,
       "venue": "Roseland Ballroom",
       "position": 3
     },
@@ -36723,8 +36723,8 @@
     },
     {
       "date": "1992-05-02",
-      "duration_ms": 702746,
-      "duration_min": 11.712433333333333,
+      "duration_ms": 702707,
+      "duration_min": 11.711783333333333,
       "venue": "Cabaret Metro",
       "position": 7
     },
@@ -37402,8 +37402,8 @@
     },
     {
       "date": "1991-04-18",
-      "duration_ms": 663275,
-      "duration_min": 11.054583333333333,
+      "duration_ms": 663213,
+      "duration_min": 11.05355,
       "venue": "Dionysus Club, The 'Sco, Oberlin College",
       "position": 12
     },
@@ -37472,8 +37472,8 @@
     },
     {
       "date": "1991-05-04",
-      "duration_ms": 661969,
-      "duration_min": 11.032816666666667,
+      "duration_ms": 661907,
+      "duration_min": 11.031783333333333,
       "venue": "Somerville Theatre",
       "position": 4
     },
@@ -37640,8 +37640,8 @@
     },
     {
       "date": "1991-12-04",
-      "duration_ms": 624013,
-      "duration_min": 10.400216666666667,
+      "duration_ms": 623973,
+      "duration_min": 10.39955,
       "venue": "E. Glenn Giltz Auditorium, SUNY-Plattsburgh",
       "position": 2
     },
@@ -37661,8 +37661,8 @@
     },
     {
       "date": "1991-12-31",
-      "duration_ms": 690207,
-      "duration_min": 11.50345,
+      "duration_ms": 690173,
+      "duration_min": 11.502883333333333,
       "venue": "Worcester Memorial Auditorium",
       "position": 17
     },
@@ -38004,15 +38004,15 @@
     },
     {
       "date": "1990-05-11",
-      "duration_ms": 717375,
-      "duration_min": 11.95625,
+      "duration_ms": 717320,
+      "duration_min": 11.955333333333334,
       "venue": "The Living Room",
       "position": 8
     },
     {
       "date": "1990-05-13",
-      "duration_ms": 742374,
-      "duration_min": 12.3729,
+      "duration_ms": 742320,
+      "duration_min": 12.372,
       "venue": "The Front",
       "position": 18
     },
@@ -38046,15 +38046,15 @@
     },
     {
       "date": "1990-06-02",
-      "duration_ms": 792921,
-      "duration_min": 13.21535,
+      "duration_ms": 792880,
+      "duration_min": 13.214666666666666,
       "venue": "Greenstreets",
       "position": 4
     },
     {
       "date": "1990-06-07",
-      "duration_ms": 684304,
-      "duration_min": 11.405066666666666,
+      "duration_ms": 684253,
+      "duration_min": 11.404216666666667,
       "venue": "The Bayou",
       "position": 5
     },
@@ -38746,8 +38746,8 @@
     },
     {
       "date": "1991-08-03",
-      "duration_ms": 683208,
-      "duration_min": 11.3868,
+      "duration_ms": 683178,
+      "duration_min": 11.3863,
       "venue": "Larrabee Farm, a.k.a. Amy\u2019s Farm",
       "position": 15
     },
@@ -38942,8 +38942,8 @@
     },
     {
       "date": "1993-08-07",
-      "duration_ms": 653270,
-      "duration_min": 10.887833333333333,
+      "duration_ms": 653227,
+      "duration_min": 10.887116666666667,
       "venue": "Darien Lake Performing Arts Center",
       "position": 6
     },
@@ -39061,8 +39061,8 @@
     },
     {
       "date": "1992-04-08",
-      "duration_ms": 672967,
-      "duration_min": 11.216116666666666,
+      "duration_ms": 672916,
+      "duration_min": 11.215266666666666,
       "venue": "El Rey Theater",
       "position": 7
     },
@@ -39138,8 +39138,8 @@
     },
     {
       "date": "1990-04-09",
-      "duration_ms": 722521,
-      "duration_min": 12.042016666666667,
+      "duration_ms": 722479,
+      "duration_min": 12.041316666666667,
       "venue": "Fly Me to the Moon Saloon",
       "position": 1
     },
@@ -39455,8 +39455,8 @@
     },
     {
       "date": "1985-10-30",
-      "duration_ms": 391288,
-      "duration_min": 6.521466666666667,
+      "duration_ms": 391231,
+      "duration_min": 6.5205166666666665,
       "venue": "Hunt's",
       "position": 4
     },
@@ -39476,8 +39476,8 @@
     },
     {
       "date": "1986-10-31",
-      "duration_ms": 404741,
-      "duration_min": 6.745683333333333,
+      "duration_ms": 404680,
+      "duration_min": 6.744666666666666,
       "venue": "Sculpture Room, Goddard College",
       "position": 4
     },
@@ -39497,8 +39497,8 @@
     },
     {
       "date": "1987-04-24",
-      "duration_ms": 359367,
-      "duration_min": 5.98945,
+      "duration_ms": 359307,
+      "duration_min": 5.98845,
       "venue": "Billings Lounge, University of Vermont",
       "position": 13
     },
@@ -39728,8 +39728,8 @@
     },
     {
       "date": "1988-02-08",
-      "duration_ms": 441391,
-      "duration_min": 7.356516666666667,
+      "duration_ms": 441347,
+      "duration_min": 7.355783333333333,
       "venue": "Nectar's",
       "position": 1
     },
@@ -39805,8 +39805,8 @@
     },
     {
       "date": "1991-10-24",
-      "duration_ms": 447216,
-      "duration_min": 7.4536,
+      "duration_ms": 447160,
+      "duration_min": 7.4526666666666666,
       "venue": "Crystal Ballroom, Hotel St. Michael",
       "position": 19
     },
@@ -39847,8 +39847,8 @@
     },
     {
       "date": "1989-08-26",
-      "duration_ms": 377182,
-      "duration_min": 6.286366666666667,
+      "duration_ms": 377153,
+      "duration_min": 6.2858833333333335,
       "venue": "Townshend Family Park",
       "position": 12
     },
@@ -40785,8 +40785,8 @@
     },
     {
       "date": "1994-04-24",
-      "duration_ms": 563461,
-      "duration_min": 9.391016666666667,
+      "duration_ms": 563419,
+      "duration_min": 9.390316666666667,
       "venue": "Grady Cole Center",
       "position": 11
     },
@@ -41002,8 +41002,8 @@
     },
     {
       "date": "1988-07-30",
-      "duration_ms": 646661,
-      "duration_min": 10.777683333333334,
+      "duration_ms": 646626,
+      "duration_min": 10.7771,
       "venue": "The Roma",
       "position": 11
     },
@@ -46803,8 +46803,8 @@
     },
     {
       "date": "1992-03-14",
-      "duration_ms": 470727,
-      "duration_min": 7.84545,
+      "duration_ms": 470680,
+      "duration_min": 7.844666666666667,
       "venue": "Roseland Ballroom",
       "position": 17
     },
@@ -46866,8 +46866,8 @@
     },
     {
       "date": "1992-05-03",
-      "duration_ms": 469603,
-      "duration_min": 7.826716666666667,
+      "duration_ms": 469547,
+      "duration_min": 7.825783333333334,
       "venue": "Michigan State University Union Ballroom",
       "position": 7
     },
@@ -46922,8 +46922,8 @@
     },
     {
       "date": "1992-12-03",
-      "duration_ms": 603481,
-      "duration_min": 10.058016666666667,
+      "duration_ms": 603427,
+      "duration_min": 10.057116666666667,
       "venue": "Bogart's",
       "position": 4
     },
@@ -47524,8 +47524,8 @@
     },
     {
       "date": "1993-12-28",
-      "duration_ms": 592509,
-      "duration_min": 9.87515,
+      "duration_ms": 592467,
+      "duration_min": 9.87445,
       "venue": "Bender Arena, American University",
       "position": 3
     },
@@ -47615,8 +47615,8 @@
     },
     {
       "date": "1991-04-18",
-      "duration_ms": 430367,
-      "duration_min": 7.172783333333333,
+      "duration_ms": 430307,
+      "duration_min": 7.171783333333333,
       "venue": "Dionysus Club, The 'Sco, Oberlin College",
       "position": 18
     },
@@ -47629,8 +47629,8 @@
     },
     {
       "date": "1991-04-26",
-      "duration_ms": 408529,
-      "duration_min": 6.808816666666667,
+      "duration_ms": 408480,
+      "duration_min": 6.808,
       "venue": "Hartman Union Activities Center, Plymouth State University",
       "position": 12
     },
@@ -47650,8 +47650,8 @@
     },
     {
       "date": "1991-05-04",
-      "duration_ms": 457247,
-      "duration_min": 7.620783333333334,
+      "duration_ms": 457187,
+      "duration_min": 7.619783333333333,
       "venue": "Somerville Theatre",
       "position": 6
     },
@@ -47727,8 +47727,8 @@
     },
     {
       "date": "1991-10-18",
-      "duration_ms": 454713,
-      "duration_min": 7.57855,
+      "duration_ms": 454667,
+      "duration_min": 7.5777833333333335,
       "venue": "Great American Music Hall",
       "position": 19
     },
@@ -47790,15 +47790,15 @@
     },
     {
       "date": "1989-05-13",
-      "duration_ms": 479713,
-      "duration_min": 7.995216666666667,
+      "duration_ms": 479667,
+      "duration_min": 7.99445,
       "venue": "The Orange Grove",
       "position": 11
     },
     {
       "date": "1989-05-21",
-      "duration_ms": 475899,
-      "duration_min": 7.93165,
+      "duration_ms": 475840,
+      "duration_min": 7.930666666666666,
       "venue": "320 Spear Street",
       "position": 7
     },
@@ -48035,8 +48035,8 @@
     },
     {
       "date": "1990-01-26",
-      "duration_ms": 508578,
-      "duration_min": 8.4763,
+      "duration_ms": 508520,
+      "duration_min": 8.475333333333333,
       "venue": "Tree Cafe",
       "position": 7
     },
@@ -48098,8 +48098,8 @@
     },
     {
       "date": "1990-09-15",
-      "duration_ms": 644258,
-      "duration_min": 10.737633333333333,
+      "duration_ms": 644213,
+      "duration_min": 10.736883333333333,
       "venue": "The Colonial Theatre",
       "position": 15
     },
@@ -49346,8 +49346,8 @@
     },
     {
       "date": "1992-05-02",
-      "duration_ms": 499122,
-      "duration_min": 8.3187,
+      "duration_ms": 499080,
+      "duration_min": 8.318,
       "venue": "Cabaret Metro",
       "position": 8
     },
@@ -49416,8 +49416,8 @@
     },
     {
       "date": "1992-07-12",
-      "duration_ms": 517982,
-      "duration_min": 8.633033333333334,
+      "duration_ms": 517933,
+      "duration_min": 8.632216666666666,
       "venue": "Jones Beach Amphitheater",
       "position": 7
     },
@@ -49430,8 +49430,8 @@
     },
     {
       "date": "1992-07-16",
-      "duration_ms": 499174,
-      "duration_min": 8.319566666666667,
+      "duration_ms": 499133,
+      "duration_min": 8.318883333333334,
       "venue": "Flood Zone",
       "position": 7
     },
@@ -49486,8 +49486,8 @@
     },
     {
       "date": "1992-11-25",
-      "duration_ms": 517747,
-      "duration_min": 8.629116666666667,
+      "duration_ms": 517707,
+      "duration_min": 8.62845,
       "venue": "Keswick Theatre",
       "position": 5
     },
@@ -49507,8 +49507,8 @@
     },
     {
       "date": "1992-12-03",
-      "duration_ms": 533211,
-      "duration_min": 8.88685,
+      "duration_ms": 533147,
+      "duration_min": 8.885783333333332,
       "venue": "Bogart's",
       "position": 1
     },
@@ -51138,8 +51138,8 @@
     },
     {
       "date": "1994-04-24",
-      "duration_ms": 636604,
-      "duration_min": 10.610066666666667,
+      "duration_ms": 636547,
+      "duration_min": 10.609116666666667,
       "venue": "Grady Cole Center",
       "position": 4
     },
@@ -51201,8 +51201,8 @@
     },
     {
       "date": "1993-08-07",
-      "duration_ms": 562625,
-      "duration_min": 9.377083333333333,
+      "duration_ms": 562573,
+      "duration_min": 9.376216666666666,
       "venue": "Darien Lake Performing Arts Center",
       "position": 7
     },
@@ -51383,8 +51383,8 @@
     },
     {
       "date": "1992-07-19",
-      "duration_ms": 422322,
-      "duration_min": 7.0387,
+      "duration_ms": 422293,
+      "duration_min": 7.038216666666667,
       "venue": "Garden State Arts Center",
       "position": 2
     },
@@ -51770,15 +51770,15 @@
     },
     {
       "date": "1992-05-03",
-      "duration_ms": 346645,
-      "duration_min": 5.777416666666666,
+      "duration_ms": 346600,
+      "duration_min": 5.776666666666666,
       "venue": "Michigan State University Union Ballroom",
       "position": 19
     },
     {
       "date": "1992-05-05",
-      "duration_ms": 484807,
-      "duration_min": 8.080116666666667,
+      "duration_ms": 484773,
+      "duration_min": 8.07955,
       "venue": "Bogart's",
       "position": 18
     },
@@ -51805,8 +51805,8 @@
     },
     {
       "date": "1992-07-16",
-      "duration_ms": 593894,
-      "duration_min": 9.898233333333334,
+      "duration_ms": 593853,
+      "duration_min": 9.89755,
       "venue": "Flood Zone",
       "position": 22
     },
@@ -52442,8 +52442,8 @@
     },
     {
       "date": "1991-04-19",
-      "duration_ms": 392046,
-      "duration_min": 6.5341,
+      "duration_ms": 392000,
+      "duration_min": 6.533333333333333,
       "venue": "Nietzsche\u2019s",
       "position": 12
     },
@@ -52484,15 +52484,15 @@
     },
     {
       "date": "1991-05-17",
-      "duration_ms": 412787,
-      "duration_min": 6.879783333333333,
+      "duration_ms": 412747,
+      "duration_min": 6.8791166666666665,
       "venue": "Campus Club",
       "position": 14
     },
     {
       "date": "1991-05-04",
-      "duration_ms": 331128,
-      "duration_min": 5.5188,
+      "duration_ms": 331080,
+      "duration_min": 5.518,
       "venue": "Somerville Theatre",
       "position": 11
     },
@@ -52582,22 +52582,22 @@
     },
     {
       "date": "1991-10-18",
-      "duration_ms": 376189,
-      "duration_min": 6.269816666666666,
+      "duration_ms": 376147,
+      "duration_min": 6.269116666666666,
       "venue": "Great American Music Hall",
       "position": 16
     },
     {
       "date": "1991-10-24",
-      "duration_ms": 404532,
-      "duration_min": 6.7422,
+      "duration_ms": 404486,
+      "duration_min": 6.741433333333333,
       "venue": "Crystal Ballroom, Hotel St. Michael",
       "position": 15
     },
     {
       "date": "1991-10-27",
-      "duration_ms": 359210,
-      "duration_min": 5.986833333333333,
+      "duration_ms": 359150,
+      "duration_min": 5.985833333333333,
       "venue": "Elk Ballroom",
       "position": 19
     },
@@ -52666,8 +52666,8 @@
     },
     {
       "date": "1991-12-04",
-      "duration_ms": 352157,
-      "duration_min": 5.869283333333334,
+      "duration_ms": 352107,
+      "duration_min": 5.86845,
       "venue": "E. Glenn Giltz Auditorium, SUNY-Plattsburgh",
       "position": 17
     },
@@ -52743,8 +52743,8 @@
     },
     {
       "date": "1989-05-21",
-      "duration_ms": 389329,
-      "duration_min": 6.488816666666667,
+      "duration_ms": 389267,
+      "duration_min": 6.487783333333334,
       "venue": "320 Spear Street",
       "position": 6
     },
@@ -52995,8 +52995,8 @@
     },
     {
       "date": "1990-01-29",
-      "duration_ms": 358949,
-      "duration_min": 5.982483333333334,
+      "duration_ms": 358888,
+      "duration_min": 5.981466666666667,
       "venue": "The Haunt",
       "position": 5
     },
@@ -53044,8 +53044,8 @@
     },
     {
       "date": "1990-03-03",
-      "duration_ms": 380787,
-      "duration_min": 6.34645,
+      "duration_ms": 380733,
+      "duration_min": 6.34555,
       "venue": "The Wetlands Preserve",
       "position": 3
     },
@@ -53128,15 +53128,15 @@
     },
     {
       "date": "1990-05-11",
-      "duration_ms": 426762,
-      "duration_min": 7.1127,
+      "duration_ms": 426720,
+      "duration_min": 7.112,
       "venue": "The Living Room",
       "position": 3
     },
     {
       "date": "1990-05-13",
-      "duration_ms": 397662,
-      "duration_min": 6.6277,
+      "duration_ms": 397613,
+      "duration_min": 6.626883333333334,
       "venue": "The Front",
       "position": 13
     },
@@ -53226,8 +53226,8 @@
     },
     {
       "date": "1990-09-29",
-      "duration_ms": 369659,
-      "duration_min": 6.160983333333333,
+      "duration_ms": 369600,
+      "duration_min": 6.16,
       "venue": "23 East Cabaret",
       "position": 19
     },
@@ -53317,8 +53317,8 @@
     },
     {
       "date": "1990-11-17",
-      "duration_ms": 350537,
-      "duration_min": 5.8422833333333335,
+      "duration_ms": 350493,
+      "duration_min": 5.84155,
       "venue": "Somerville Theatre",
       "position": 16
     },
@@ -53338,8 +53338,8 @@
     },
     {
       "date": "1990-11-30",
-      "duration_ms": 349022,
-      "duration_min": 5.817033333333334,
+      "duration_ms": 348973,
+      "duration_min": 5.816216666666667,
       "venue": "The Colonial Theatre",
       "position": 4
     },
@@ -54626,15 +54626,15 @@
     },
     {
       "date": "1988-08-04",
-      "duration_ms": 322142,
-      "duration_min": 5.369033333333333,
+      "duration_ms": 322098,
+      "duration_min": 5.3683,
       "venue": "The Roma",
       "position": 19
     },
     {
       "date": "1990-04-08",
-      "duration_ms": 366315,
-      "duration_min": 6.10525,
+      "duration_ms": 366274,
+      "duration_min": 6.104566666666667,
       "venue": "Fly Me to the Moon Saloon",
       "position": 15
     },
@@ -54759,8 +54759,8 @@
     },
     {
       "date": "1989-08-23",
-      "duration_ms": 286903,
-      "duration_min": 4.781716666666667,
+      "duration_ms": 286853,
+      "duration_min": 4.780883333333334,
       "venue": "The Living Room",
       "position": 1
     },
@@ -54990,8 +54990,8 @@
     },
     {
       "date": "1991-02-26",
-      "duration_ms": 362472,
-      "duration_min": 6.0412,
+      "duration_ms": 362428,
+      "duration_min": 6.040466666666667,
       "venue": "The Barrel House",
       "position": 23
     },
@@ -56611,8 +56611,8 @@
     },
     {
       "date": "1991-10-24",
-      "duration_ms": 188656,
-      "duration_min": 3.1442666666666668,
+      "duration_ms": 188613,
+      "duration_min": 3.14355,
       "venue": "Crystal Ballroom, Hotel St. Michael",
       "position": 18
     },
@@ -56632,8 +56632,8 @@
     },
     {
       "date": "1991-10-31",
-      "duration_ms": 185287,
-      "duration_min": 3.0881166666666666,
+      "duration_ms": 185244,
+      "duration_min": 3.0874,
       "venue": "Armstrong Hall, Colorado College",
       "position": 23
     },
@@ -56744,8 +56744,8 @@
     },
     {
       "date": "1990-09-15",
-      "duration_ms": 208536,
-      "duration_min": 3.4756,
+      "duration_ms": 208493,
+      "duration_min": 3.4748833333333335,
       "venue": "The Colonial Theatre",
       "position": 6
     },
@@ -56758,8 +56758,8 @@
     },
     {
       "date": "1990-09-20",
-      "duration_ms": 236069,
-      "duration_min": 3.9344833333333336,
+      "duration_ms": 236013,
+      "duration_min": 3.93355,
       "venue": "Somerville Theatre",
       "position": 15
     },
@@ -58505,8 +58505,8 @@
   "possum": [
     {
       "date": "1985-10-30",
-      "duration_ms": 405603,
-      "duration_min": 6.76005,
+      "duration_ms": 405549,
+      "duration_min": 6.75915,
       "venue": "Hunt's",
       "position": 3
     },
@@ -58533,15 +58533,15 @@
     },
     {
       "date": "1987-03-06",
-      "duration_ms": 497607,
-      "duration_min": 8.29345,
+      "duration_ms": 497560,
+      "duration_min": 8.292666666666667,
       "venue": "Goddard College",
       "position": 11
     },
     {
       "date": "1987-04-24",
-      "duration_ms": 381048,
-      "duration_min": 6.3508,
+      "duration_ms": 381000,
+      "duration_min": 6.35,
       "venue": "Billings Lounge, University of Vermont",
       "position": 3
     },
@@ -59156,8 +59156,8 @@
     },
     {
       "date": "1993-12-28",
-      "duration_ms": 734433,
-      "duration_min": 12.24055,
+      "duration_ms": 734373,
+      "duration_min": 12.23955,
       "venue": "Bender Arena, American University",
       "position": 10
     },
@@ -59352,8 +59352,8 @@
     },
     {
       "date": "1991-04-18",
-      "duration_ms": 644833,
-      "duration_min": 10.747216666666667,
+      "duration_ms": 644787,
+      "duration_min": 10.74645,
       "venue": "Dionysus Club, The 'Sco, Oberlin College",
       "position": 20
     },
@@ -59408,8 +59408,8 @@
     },
     {
       "date": "1991-05-17",
-      "duration_ms": 523285,
-      "duration_min": 8.721416666666666,
+      "duration_ms": 523227,
+      "duration_min": 8.72045,
       "venue": "Campus Club",
       "position": 16
     },
@@ -59485,15 +59485,15 @@
     },
     {
       "date": "1991-09-30",
-      "duration_ms": 539638,
-      "duration_min": 8.993966666666667,
+      "duration_ms": 539573,
+      "duration_min": 8.992883333333333,
       "venue": "The Dugout Lounge, Ohio University",
       "position": 11
     },
     {
       "date": "1991-10-12",
-      "duration_ms": 478485,
-      "duration_min": 7.97475,
+      "duration_ms": 478427,
+      "duration_min": 7.9737833333333334,
       "venue": "Roseland Theater",
       "position": 2
     },
@@ -59506,15 +59506,15 @@
     },
     {
       "date": "1991-10-24",
-      "duration_ms": 585874,
-      "duration_min": 9.764566666666667,
+      "duration_ms": 585812,
+      "duration_min": 9.763533333333333,
       "venue": "Crystal Ballroom, Hotel St. Michael",
       "position": 24
     },
     {
       "date": "1991-10-27",
-      "duration_ms": 486348,
-      "duration_min": 8.1058,
+      "duration_ms": 486289,
+      "duration_min": 8.104816666666666,
       "venue": "Elk Ballroom",
       "position": 27
     },
@@ -59604,15 +59604,15 @@
     },
     {
       "date": "1989-02-18",
-      "duration_ms": 459050,
-      "duration_min": 7.650833333333333,
+      "duration_ms": 459004,
+      "duration_min": 7.650066666666667,
       "venue": "Old Stone Church",
       "position": 9
     },
     {
       "date": "1989-02-24",
-      "duration_ms": 474984,
-      "duration_min": 7.9164,
+      "duration_ms": 474920,
+      "duration_min": 7.915333333333334,
       "venue": "The Front",
       "position": 8
     },
@@ -59646,8 +59646,8 @@
     },
     {
       "date": "1989-04-30",
-      "duration_ms": 482273,
-      "duration_min": 8.037883333333333,
+      "duration_ms": 482227,
+      "duration_min": 8.037116666666666,
       "venue": "Night Stage",
       "position": 11
     },
@@ -59961,8 +59961,8 @@
     },
     {
       "date": "1990-01-29",
-      "duration_ms": 406596,
-      "duration_min": 6.7766,
+      "duration_ms": 406535,
+      "duration_min": 6.7755833333333335,
       "venue": "The Haunt",
       "position": 7
     },
@@ -60031,8 +60031,8 @@
     },
     {
       "date": "1990-03-03",
-      "duration_ms": 486975,
-      "duration_min": 8.11625,
+      "duration_ms": 486933,
+      "duration_min": 8.11555,
       "venue": "The Wetlands Preserve",
       "position": 12
     },
@@ -60122,15 +60122,15 @@
     },
     {
       "date": "1990-05-11",
-      "duration_ms": 550661,
-      "duration_min": 9.177683333333333,
+      "duration_ms": 550600,
+      "duration_min": 9.176666666666666,
       "venue": "The Living Room",
       "position": 7
     },
     {
       "date": "1990-05-13",
-      "duration_ms": 668735,
-      "duration_min": 11.145583333333333,
+      "duration_ms": 668680,
+      "duration_min": 11.144666666666666,
       "venue": "The Front",
       "position": 21
     },
@@ -60157,8 +60157,8 @@
     },
     {
       "date": "1990-05-31",
-      "duration_ms": 509231,
-      "duration_min": 8.487183333333334,
+      "duration_ms": 509187,
+      "duration_min": 8.48645,
       "venue": "The Georgia Theatre",
       "position": 1
     },
@@ -60171,8 +60171,8 @@
     },
     {
       "date": "1990-06-02",
-      "duration_ms": 495438,
-      "duration_min": 8.2573,
+      "duration_ms": 495385,
+      "duration_min": 8.256416666666667,
       "venue": "Greenstreets",
       "position": 5
     },
@@ -60185,8 +60185,8 @@
     },
     {
       "date": "1990-06-07",
-      "duration_ms": 502622,
-      "duration_min": 8.377033333333333,
+      "duration_ms": 502560,
+      "duration_min": 8.376,
       "venue": "The Bayou",
       "position": 3
     },
@@ -60220,8 +60220,8 @@
     },
     {
       "date": "1990-06-17",
-      "duration_ms": 508317,
-      "duration_min": 8.47195,
+      "duration_ms": 508253,
+      "duration_min": 8.470883333333333,
       "venue": "Wendell Studios",
       "position": 15
     },
@@ -60234,22 +60234,22 @@
     },
     {
       "date": "1990-09-15",
-      "duration_ms": 685296,
-      "duration_min": 11.4216,
+      "duration_ms": 685253,
+      "duration_min": 11.420883333333334,
       "venue": "The Colonial Theatre",
       "position": 22
     },
     {
       "date": "1990-09-20",
-      "duration_ms": 639608,
-      "duration_min": 10.660133333333333,
+      "duration_ms": 639560,
+      "duration_min": 10.659333333333333,
       "venue": "Somerville Theatre",
       "position": 11
     },
     {
       "date": "1990-09-22",
-      "duration_ms": 555468,
-      "duration_min": 9.2578,
+      "duration_ms": 555413,
+      "duration_min": 9.256883333333333,
       "venue": "Student Union Ballroom, University of Massachusetts",
       "position": 23
     },
@@ -60353,8 +60353,8 @@
     },
     {
       "date": "1990-11-17",
-      "duration_ms": 638067,
-      "duration_min": 10.63445,
+      "duration_ms": 638013,
+      "duration_min": 10.63355,
       "venue": "Somerville Theatre",
       "position": 19
     },
@@ -60367,8 +60367,8 @@
     },
     {
       "date": "1990-11-30",
-      "duration_ms": 629394,
-      "duration_min": 10.4899,
+      "duration_ms": 629333,
+      "duration_min": 10.488883333333334,
       "venue": "The Colonial Theatre",
       "position": 11
     },
@@ -61270,8 +61270,8 @@
     },
     {
       "date": "1991-08-03",
-      "duration_ms": 544104,
-      "duration_min": 9.0684,
+      "duration_ms": 544061,
+      "duration_min": 9.067683333333333,
       "venue": "Larrabee Farm, a.k.a. Amy\u2019s Farm",
       "position": 32
     },
@@ -61298,8 +61298,8 @@
     },
     {
       "date": "1990-04-29",
-      "duration_ms": 500820,
-      "duration_min": 8.347,
+      "duration_ms": 500773,
+      "duration_min": 8.346216666666667,
       "venue": "Woodbury Ski & Racquet Club",
       "position": 2
     },
@@ -61704,15 +61704,15 @@
     },
     {
       "date": "1988-07-30",
-      "duration_ms": 376320,
-      "duration_min": 6.272,
+      "duration_ms": 376270,
+      "duration_min": 6.271166666666667,
       "venue": "The Roma",
       "position": 14
     },
     {
       "date": "1988-08-04",
-      "duration_ms": 383582,
-      "duration_min": 6.393033333333333,
+      "duration_ms": 383533,
+      "duration_min": 6.392216666666667,
       "venue": "The Roma",
       "position": 21
     },
@@ -62040,8 +62040,8 @@
     },
     {
       "date": "1991-02-26",
-      "duration_ms": 471336,
-      "duration_min": 7.8556,
+      "duration_ms": 471289,
+      "duration_min": 7.854816666666666,
       "venue": "The Barrel House",
       "position": 19
     },
@@ -62159,8 +62159,8 @@
     },
     {
       "date": "1990-11-09",
-      "duration_ms": 562176,
-      "duration_min": 9.3696,
+      "duration_ms": 562147,
+      "duration_min": 9.369116666666667,
       "venue": "Lounge Ax",
       "position": 4
     },
@@ -68097,15 +68097,15 @@
     },
     {
       "date": "1988-08-05",
-      "duration_ms": 285884,
-      "duration_min": 4.764733333333333,
+      "duration_ms": 285837,
+      "duration_min": 4.76395,
       "venue": "The Roma",
       "position": 3
     },
     {
       "date": "1988-08-05",
-      "duration_ms": 45976,
-      "duration_min": 0.7662666666666667,
+      "duration_ms": 45935,
+      "duration_min": 0.7655833333333333,
       "venue": "The Roma",
       "position": 5
     },
@@ -71416,8 +71416,8 @@
     },
     {
       "date": "1993-12-28",
-      "duration_ms": 535876,
-      "duration_min": 8.931266666666666,
+      "duration_ms": 535813,
+      "duration_min": 8.930216666666666,
       "venue": "Bender Arena, American University",
       "position": 7
     },
@@ -71486,15 +71486,15 @@
     },
     {
       "date": "1991-10-24",
-      "duration_ms": 383373,
-      "duration_min": 6.38955,
+      "duration_ms": 383333,
+      "duration_min": 6.388883333333333,
       "venue": "Crystal Ballroom, Hotel St. Michael",
       "position": 7
     },
     {
       "date": "1991-10-31",
-      "duration_ms": 393979,
-      "duration_min": 6.566316666666666,
+      "duration_ms": 393926,
+      "duration_min": 6.565433333333333,
       "venue": "Armstrong Hall, Colorado College",
       "position": 3
     },
@@ -71535,8 +71535,8 @@
     },
     {
       "date": "1989-05-21",
-      "duration_ms": 346175,
-      "duration_min": 5.769583333333333,
+      "duration_ms": 346133,
+      "duration_min": 5.768883333333333,
       "venue": "320 Spear Street",
       "position": 11
     },
@@ -71570,8 +71570,8 @@
     },
     {
       "date": "1989-08-12",
-      "duration_ms": 328960,
-      "duration_min": 5.482666666666667,
+      "duration_ms": 328907,
+      "duration_min": 5.4817833333333335,
       "venue": "Burlington Boathouse",
       "position": 13
     },
@@ -71584,8 +71584,8 @@
     },
     {
       "date": "1989-08-26",
-      "duration_ms": 390583,
-      "duration_min": 6.509716666666667,
+      "duration_ms": 390548,
+      "duration_min": 6.509133333333334,
       "venue": "Townshend Family Park",
       "position": 11
     },
@@ -71829,8 +71829,8 @@
     },
     {
       "date": "1990-02-22",
-      "duration_ms": 376869,
-      "duration_min": 6.28115,
+      "duration_ms": 376813,
+      "duration_min": 6.280216666666667,
       "venue": "Mabel Brown Room, Keene State College",
       "position": 4
     },
@@ -71906,8 +71906,8 @@
     },
     {
       "date": "1990-05-11",
-      "duration_ms": 417776,
-      "duration_min": 6.962933333333333,
+      "duration_ms": 417720,
+      "duration_min": 6.962,
       "venue": "The Living Room",
       "position": 14
     },
@@ -71948,8 +71948,8 @@
     },
     {
       "date": "1990-09-29",
-      "duration_ms": 416366,
-      "duration_min": 6.939433333333334,
+      "duration_ms": 416307,
+      "duration_min": 6.93845,
       "venue": "23 East Cabaret",
       "position": 4
     },
@@ -72487,15 +72487,15 @@
     },
     {
       "date": "1991-08-03",
-      "duration_ms": 378888,
-      "duration_min": 6.3148,
+      "duration_ms": 378848,
+      "duration_min": 6.314133333333333,
       "venue": "Larrabee Farm, a.k.a. Amy\u2019s Farm",
       "position": 26
     },
     {
       "date": "1990-04-29",
-      "duration_ms": 412839,
-      "duration_min": 6.88065,
+      "duration_ms": 412787,
+      "duration_min": 6.879783333333333,
       "venue": "Woodbury Ski & Racquet Club",
       "position": 3
     },
@@ -72543,8 +72543,8 @@
     },
     {
       "date": "1994-04-24",
-      "duration_ms": 461035,
-      "duration_min": 7.683916666666667,
+      "duration_ms": 460987,
+      "duration_min": 7.683116666666667,
       "venue": "Grady Cole Center",
       "position": 2
     },
