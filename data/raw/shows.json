@@ -149049,7 +149049,7 @@
         "gap": 0
       },
       {
-        "song": "I Want To Be a Cowboy's Sweetheart",
+        "song": "I Want to Be a Cowboy's Sweetheart",
         "position": 21,
         "set": "e",
         "isjamchart": 0,
@@ -307644,7 +307644,7 @@
         "song": "Pillow Jets",
         "position": 4,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 17
       },
       {
@@ -307658,7 +307658,7 @@
         "song": "Ghost",
         "position": 6,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 1
       },
       {
@@ -307672,14 +307672,14 @@
         "song": "Down with Disease",
         "position": 8,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 3
       },
       {
         "song": "Tweezer",
         "position": 9,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 2
       },
       {
@@ -307805,7 +307805,7 @@
         "song": "What's Going Through Your Mind",
         "position": 9,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 3
       },
       {
@@ -307889,7 +307889,7 @@
         "song": "The Moma Dance",
         "position": 2,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 4
       },
       {
@@ -307910,7 +307910,7 @@
         "song": "Halley's Comet",
         "position": 5,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 9
       },
       {
@@ -307924,7 +307924,7 @@
         "song": "The Squirming Coil",
         "position": 7,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 10
       },
       {
@@ -307938,14 +307938,14 @@
         "song": "No Men In No Man's Land",
         "position": 9,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 5
       },
       {
         "song": "Simple",
         "position": 10,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 10
       },
       {
@@ -307959,7 +307959,7 @@
         "song": "You Enjoy Myself",
         "position": 12,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 8
       },
       {
@@ -308008,7 +308008,7 @@
         "song": "Wolfman's Brother",
         "position": 4,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 6
       },
       {
@@ -308022,7 +308022,7 @@
         "song": "Axilla (Part II)",
         "position": 6,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 4
       },
       {
@@ -308043,14 +308043,14 @@
         "song": "Life Saving Gun",
         "position": 9,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 6
       },
       {
         "song": "Light",
         "position": 10,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 4
       },
       {
@@ -308113,7 +308113,7 @@
         "song": "Gumbo",
         "position": 1,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 13
       },
       {
@@ -308141,14 +308141,14 @@
         "song": "Roggae",
         "position": 5,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 5
       },
       {
         "song": "Tube",
         "position": 6,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 7
       },
       {
@@ -308176,14 +308176,14 @@
         "song": "Ruby Waves",
         "position": 10,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 8
       },
       {
         "song": "Golden Age",
         "position": 11,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 9
       },
       {
@@ -308267,21 +308267,21 @@
         "song": "Plasma",
         "position": 5,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 8
       },
       {
         "song": "Tweezer",
         "position": 6,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 0
       },
       {
         "song": "Plasma",
         "position": 7,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 0
       },
       {
@@ -308316,7 +308316,7 @@
         "song": "Crosseyed and Painless",
         "position": 12,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 11
       },
       {
@@ -308330,7 +308330,7 @@
         "song": "Crosseyed and Painless",
         "position": 14,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 0
       },
       {
@@ -308351,7 +308351,7 @@
         "song": "Tweezer",
         "position": 17,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 0
       },
       {
@@ -308414,7 +308414,7 @@
         "song": "Free",
         "position": 2,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 3
       },
       {
@@ -308428,7 +308428,7 @@
         "song": "Theme from the Bottom",
         "position": 4,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 13
       },
       {
@@ -308442,7 +308442,7 @@
         "song": "Ether Edge",
         "position": 6,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 19
       },
       {
@@ -308463,14 +308463,14 @@
         "song": "Fuego",
         "position": 9,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 6
       },
       {
         "song": "Twenty Years Later",
         "position": 10,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 36
       },
       {
@@ -308491,7 +308491,7 @@
         "song": "Piper",
         "position": 13,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 22
       },
       {
@@ -308568,7 +308568,7 @@
         "song": "Wolfman's Brother",
         "position": 5,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 4
       },
       {
@@ -308582,7 +308582,7 @@
         "song": "My Friend, My Friend",
         "position": 7,
         "set": "1",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 8
       },
       {
@@ -308596,14 +308596,14 @@
         "song": "Prince Caspian",
         "position": 9,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 10
       },
       {
         "song": "Blaze On",
         "position": 10,
         "set": "2",
-        "isjamchart": 0,
+        "isjamchart": 1,
         "gap": 5
       },
       {

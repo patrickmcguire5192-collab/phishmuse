@@ -1,7 +1,7 @@
 {
   "you-enjoy-myself": {
     "track_count": 601,
-    "avg_duration_min": 18.473137992235166,
+    "avg_duration_min": 18.47305244037715,
     "median_duration_min": 18.39005,
     "min_duration_min": 0.5666666666666667,
     "max_duration_min": 40.5329,
@@ -67,7 +67,7 @@
   },
   "tweezer": {
     "track_count": 470,
-    "avg_duration_min": 13.161543510638298,
+    "avg_duration_min": 13.161466241134752,
     "median_duration_min": 12.169583333333334,
     "min_duration_min": 0.5303166666666667,
     "max_duration_min": 50.276133333333334,
@@ -133,7 +133,7 @@
   },
   "down-with-disease": {
     "track_count": 340,
-    "avg_duration_min": 13.380424509803921,
+    "avg_duration_min": 13.380387696078431,
     "median_duration_min": 12.503516666666666,
     "min_duration_min": 0.93,
     "max_duration_min": 35.3055,
@@ -199,9 +199,9 @@
   },
   "ghost": {
     "track_count": 238,
-    "avg_duration_min": 13.592663095238095,
+    "avg_duration_min": 13.592588445378151,
     "median_duration_min": 13.1777,
-    "min_duration_min": 0.596,
+    "min_duration_min": 0.5953333333333334,
     "max_duration_min": 31.748783333333332,
     "longest": {
       "date": "2003-08-03",
@@ -250,7 +250,7 @@
   },
   "david-bowie": {
     "track_count": 477,
-    "avg_duration_min": 13.02820677847659,
+    "avg_duration_min": 13.028154122990916,
     "median_duration_min": 12.613933333333334,
     "min_duration_min": 0.11658333333333333,
     "max_duration_min": 37.4617,
@@ -306,7 +306,7 @@
   },
   "harry-hood": {
     "track_count": 436,
-    "avg_duration_min": 13.389237652905198,
+    "avg_duration_min": 13.389170603975534,
     "median_duration_min": 13.266983333333334,
     "min_duration_min": 2.5425833333333334,
     "max_duration_min": 29.589033333333333,
@@ -327,7 +327,7 @@
   },
   "ruby-waves": {
     "track_count": 47,
-    "avg_duration_min": 16.601554609929078,
+    "avg_duration_min": 16.601497163120566,
     "median_duration_min": 14.7992,
     "min_duration_min": 0.6434833333333333,
     "max_duration_min": 38.16968333333333,
@@ -378,7 +378,7 @@
   },
   "soul-planet": {
     "track_count": 26,
-    "avg_duration_min": 14.183421794871794,
+    "avg_duration_min": 14.183385897435898,
     "median_duration_min": 13.450883333333334,
     "min_duration_min": 1.1084166666666666,
     "max_duration_min": 46.83233333333333,
@@ -404,7 +404,7 @@
   },
   "mercury": {
     "track_count": 48,
-    "avg_duration_min": 14.267363194444444,
+    "avg_duration_min": 14.26726875,
     "median_duration_min": 13.408216666666666,
     "min_duration_min": 7.154,
     "max_duration_min": 25.03836666666667,
@@ -425,7 +425,7 @@
   },
   "fluffhead": {
     "track_count": 277,
-    "avg_duration_min": 14.624917027677498,
+    "avg_duration_min": 14.624848315282792,
     "median_duration_min": 14.65525,
     "min_duration_min": 3.94145,
     "max_duration_min": 32.9769,
@@ -446,7 +446,7 @@
   },
   "drowned": {
     "track_count": 48,
-    "avg_duration_min": 14.445431597222223,
+    "avg_duration_min": 14.445418402777777,
     "median_duration_min": 13.509633333333333,
     "min_duration_min": 4.917116666666667,
     "max_duration_min": 31.36915,
@@ -482,13 +482,13 @@
   },
   "simple": {
     "track_count": 218,
-    "avg_duration_min": 10.296913073394496,
+    "avg_duration_min": 10.296811697247705,
     "median_duration_min": 8.693116666666667,
-    "min_duration_min": 1.3466166666666666,
-    "max_duration_min": 40.8572,
+    "min_duration_min": 1.3457833333333333,
+    "max_duration_min": 40.85666666666667,
     "longest": {
       "date": "2024-07-27",
-      "duration_min": 40.8572,
+      "duration_min": 40.85666666666667,
       "venue": "Alpine Valley Music Theatre"
     },
     "monster_count": 8,
@@ -538,7 +538,7 @@
   },
   "piper": {
     "track_count": 212,
-    "avg_duration_min": 11.127236949685535,
+    "avg_duration_min": 11.12715896226415,
     "median_duration_min": 9.915216666666666,
     "min_duration_min": 0.6048333333333333,
     "max_duration_min": 32.66925,
@@ -564,7 +564,7 @@
   },
   "bathtub-gin": {
     "track_count": 315,
-    "avg_duration_min": 12.132007037037036,
+    "avg_duration_min": 12.131927248677249,
     "median_duration_min": 11.901383333333333,
     "min_duration_min": 0.3938833333333333,
     "max_duration_min": 31.05915,
@@ -600,7 +600,7 @@
   },
   "run-like-an-antelope": {
     "track_count": 500,
-    "avg_duration_min": 11.1257071,
+    "avg_duration_min": 11.1256517,
     "median_duration_min": 10.958216666666667,
     "min_duration_min": 0.07358333333333333,
     "max_duration_min": 20.661916666666666,
@@ -615,7 +615,7 @@
   },
   "chalk-dust-torture": {
     "track_count": 522,
-    "avg_duration_min": 8.398675319284802,
+    "avg_duration_min": 8.398618901660281,
     "median_duration_min": 7.060033333333333,
     "min_duration_min": 0.93605,
     "max_duration_min": 28.814,
@@ -661,7 +661,7 @@
   },
   "stash": {
     "track_count": 451,
-    "avg_duration_min": 11.485776607538803,
+    "avg_duration_min": 11.485683518107908,
     "median_duration_min": 11.36065,
     "min_duration_min": 0.9164666666666667,
     "max_duration_min": 30.423666666666666,
@@ -682,7 +682,7 @@
   },
   "reba": {
     "track_count": 404,
-    "avg_duration_min": 12.931342367986797,
+    "avg_duration_min": 12.931269265676567,
     "median_duration_min": 12.642833333333334,
     "min_duration_min": 0.048766666666666666,
     "max_duration_min": 20.6855,
@@ -697,9 +697,9 @@
   },
   "slave-to-the-traffic-light": {
     "track_count": 288,
-    "avg_duration_min": 9.91703912037037,
+    "avg_duration_min": 9.916965740740741,
     "median_duration_min": 10.135516666666666,
-    "min_duration_min": 2.3096666666666668,
+    "min_duration_min": 2.308883333333333,
     "max_duration_min": 16.732583333333334,
     "longest": {
       "date": "1997-12-05",
@@ -712,7 +712,7 @@
   },
   "light": {
     "track_count": 138,
-    "avg_duration_min": 12.402057125603864,
+    "avg_duration_min": 12.402007487922706,
     "median_duration_min": 12.39075,
     "min_duration_min": 2.557383333333333,
     "max_duration_min": 23.92685,
@@ -727,13 +727,13 @@
   },
   "carini": {
     "track_count": 162,
-    "avg_duration_min": 10.848166358024692,
+    "avg_duration_min": 10.848092901234567,
     "median_duration_min": 9.24255,
     "min_duration_min": 1.00615,
-    "max_duration_min": 40.0744,
+    "max_duration_min": 40.07398333333333,
     "longest": {
       "date": "2026-07-19",
-      "duration_min": 40.0744,
+      "duration_min": 40.07398333333333,
       "venue": "Merriweather Post Pavilion"
     },
     "monster_count": 4,
@@ -763,7 +763,7 @@
   },
   "fuego": {
     "track_count": 104,
-    "avg_duration_min": 13.814517788461538,
+    "avg_duration_min": 13.814473397435897,
     "median_duration_min": 11.852183333333333,
     "min_duration_min": 5.043183333333333,
     "max_duration_min": 37.3416,
@@ -809,7 +809,7 @@
   },
   "sand": {
     "track_count": 165,
-    "avg_duration_min": 12.339042525252525,
+    "avg_duration_min": 12.338987171717172,
     "median_duration_min": 10.824,
     "min_duration_min": 1.1288,
     "max_duration_min": 39.72591666666667,
@@ -835,7 +835,7 @@
   },
   "twist": {
     "track_count": 191,
-    "avg_duration_min": 10.394148865619545,
+    "avg_duration_min": 10.39407617801047,
     "median_duration_min": 9.39625,
     "min_duration_min": 1.027,
     "max_duration_min": 24.0296,
@@ -850,7 +850,7 @@
   },
   "split-open-and-melt": {
     "track_count": 348,
-    "avg_duration_min": 11.051330699233716,
+    "avg_duration_min": 11.051245785440614,
     "median_duration_min": 10.736883333333333,
     "min_duration_min": 1.2899166666666666,
     "max_duration_min": 31.4471,
@@ -876,7 +876,7 @@
   },
   "maze": {
     "track_count": 349,
-    "avg_duration_min": 10.410002340019103,
+    "avg_duration_min": 10.409914899713467,
     "median_duration_min": 10.1357,
     "min_duration_min": 0.08666666666666667,
     "max_duration_min": 17.712683333333334,
@@ -891,7 +891,7 @@
   },
   "weekapaug-groove": {
     "track_count": 510,
-    "avg_duration_min": 7.779864411764706,
+    "avg_duration_min": 7.77979977124183,
     "median_duration_min": 7.209366666666667,
     "min_duration_min": 0.9976333333333334,
     "max_duration_min": 18.2596,
@@ -906,7 +906,7 @@
   },
   "prince-caspian": {
     "track_count": 190,
-    "avg_duration_min": 7.655073771929824,
+    "avg_duration_min": 7.655007456140352,
     "median_duration_min": 7.5448,
     "min_duration_min": 0.9272,
     "max_duration_min": 16.3352,
@@ -921,7 +921,7 @@
   },
   "tube": {
     "track_count": 199,
-    "avg_duration_min": 6.408410552763819,
+    "avg_duration_min": 6.408339698492463,
     "median_duration_min": 5.857516666666666,
     "min_duration_min": 1.6172,
     "max_duration_min": 17.554283333333334,
@@ -936,7 +936,7 @@
   },
   "crosseyed-and-painless": {
     "track_count": 75,
-    "avg_duration_min": 13.060065555555555,
+    "avg_duration_min": 13.06000888888889,
     "median_duration_min": 12.58035,
     "min_duration_min": 1.42825,
     "max_duration_min": 33.0264,
@@ -967,7 +967,7 @@
   },
   "possum": {
     "track_count": 541,
-    "avg_duration_min": 9.35016561922366,
+    "avg_duration_min": 9.350097042513864,
     "median_duration_min": 9.216866666666666,
     "min_duration_min": 0.4483333333333333,
     "max_duration_min": 17.439783333333335,
@@ -982,7 +982,7 @@
   },
   "free": {
     "track_count": 241,
-    "avg_duration_min": 9.060882434301522,
+    "avg_duration_min": 9.060782019363762,
     "median_duration_min": 8.673083333333333,
     "min_duration_min": 2.5476666666666667,
     "max_duration_min": 33.173766666666666,
@@ -1003,7 +1003,7 @@
   },
   "blaze-on": {
     "track_count": 100,
-    "avg_duration_min": 10.637910833333333,
+    "avg_duration_min": 10.637849000000001,
     "median_duration_min": 9.5412,
     "min_duration_min": 1.48225,
     "max_duration_min": 27.782966666666667,
@@ -1024,13 +1024,13 @@
   },
   "waves": {
     "track_count": 58,
-    "avg_duration_min": 10.13816896551724,
+    "avg_duration_min": 10.13813620689655,
     "median_duration_min": 9.441083333333333,
-    "min_duration_min": 6.4148,
-    "max_duration_min": 28.596683333333335,
+    "min_duration_min": 6.414,
+    "max_duration_min": 28.596816666666665,
     "longest": {
       "date": "2011-05-26",
-      "duration_min": 28.596683333333335,
+      "duration_min": 28.596816666666665,
       "venue": "Bethel Woods Center for the Arts"
     },
     "monster_count": 1,
@@ -1045,7 +1045,7 @@
   },
   "set-your-soul-free": {
     "track_count": 45,
-    "avg_duration_min": 14.60426962962963,
+    "avg_duration_min": 14.604202222222224,
     "median_duration_min": 13.111733333333333,
     "min_duration_min": 6.7052,
     "max_duration_min": 26.056,
@@ -1071,7 +1071,7 @@
   },
   "golden-age": {
     "track_count": 88,
-    "avg_duration_min": 12.752747916666666,
+    "avg_duration_min": 12.752654166666668,
     "median_duration_min": 11.92055,
     "min_duration_min": 5.717766666666667,
     "max_duration_min": 26.5004,
@@ -1102,9 +1102,9 @@
   },
   "birds-of-a-feather": {
     "track_count": 145,
-    "avg_duration_min": 8.626637701149425,
+    "avg_duration_min": 8.62656551724138,
     "median_duration_min": 7.6588,
-    "min_duration_min": 4.895783333333333,
+    "min_duration_min": 4.8948833333333335,
     "max_duration_min": 25.391016666666665,
     "longest": {
       "date": "1999-07-23",
@@ -1123,7 +1123,7 @@
   },
   "steam": {
     "track_count": 70,
-    "avg_duration_min": 8.955581666666667,
+    "avg_duration_min": 8.955550238095238,
     "median_duration_min": 9.081033333333334,
     "min_duration_min": 1.1062833333333333,
     "max_duration_min": 14.283316666666666,
@@ -1138,7 +1138,7 @@
   },
   "cities": {
     "track_count": 107,
-    "avg_duration_min": 8.014834735202491,
+    "avg_duration_min": 8.014778504672897,
     "median_duration_min": 6.858666666666666,
     "min_duration_min": 0.7111333333333333,
     "max_duration_min": 23.1505,
@@ -1153,7 +1153,7 @@
   },
   "scents-and-subtle-sounds": {
     "track_count": 52,
-    "avg_duration_min": 12.424763461538463,
+    "avg_duration_min": 12.424710576923077,
     "median_duration_min": 12.05115,
     "min_duration_min": 2.0462666666666665,
     "max_duration_min": 30.68735,
@@ -1174,7 +1174,7 @@
   },
   "theme-from-the-bottom": {
     "track_count": 199,
-    "avg_duration_min": 9.89600594639866,
+    "avg_duration_min": 9.895928140703518,
     "median_duration_min": 9.492883333333333,
     "min_duration_min": 6.8053333333333335,
     "max_duration_min": 24.206,
@@ -1189,7 +1189,7 @@
   },
   "limb-by-limb": {
     "track_count": 164,
-    "avg_duration_min": 9.474116260162601,
+    "avg_duration_min": 9.47402906504065,
     "median_duration_min": 9.130666666666666,
     "min_duration_min": 3.4080333333333335,
     "max_duration_min": 16.576283333333333,
@@ -1204,8 +1204,8 @@
   },
   "ya-mar": {
     "track_count": 231,
-    "avg_duration_min": 8.172802813852813,
-    "median_duration_min": 7.59075,
+    "avg_duration_min": 8.172719336219336,
+    "median_duration_min": 7.589783333333333,
     "min_duration_min": 3.9257666666666666,
     "max_duration_min": 18.84335,
     "longest": {
